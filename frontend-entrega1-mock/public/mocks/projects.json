@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Portal de Eventos Demo",
+    "description": "Portal web ficticio para registrar asistentes a eventos.",
+    "status": "ACTIVE",
+    "leaderId": 2,
+    "startDate": "2026-10-01",
+    "endDate": "2027-01-31",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": 2,
+    "name": "App Inventario Demo",
+    "description": "Aplicación ficticia de control de inventario.",
+    "status": "ACTIVE",
+    "leaderId": 2,
+    "startDate": "2026-09-15",
+    "endDate": "2026-12-20",
+    "createdAt": "2026-09-15"
+  },
+  {
+    "id": 3,
+    "name": "Sitio Institucional Demo",
+    "description": "Rediseño de un sitio institucional de ejemplo.",
+    "status": "PAUSED",
+    "leaderId": 3,
+    "startDate": "2026-08-01",
+    "endDate": "2027-02-28",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": 4,
+    "name": "Migración de Datos Demo",
+    "description": "Migración ficticia de datos legados.",
+    "status": "CLOSED",
+    "leaderId": 3,
+    "startDate": "2026-06-01",
+    "endDate": "2026-10-31",
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": 5,
+    "name": "Plan de Capacitación Demo",
+    "description": "Plan de capacitación interno de ejemplo.",
+    "status": "ACTIVE",
+    "leaderId": 3,
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-31",
+    "createdAt": "2026-11-01"
+  }
+]

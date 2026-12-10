@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Admin Prueba",
+    "email": "admin@example.test",
+    "role": "ADMIN",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Lider Prueba Uno",
+    "email": "lider1@example.test",
+    "role": "LEADER",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Lider Prueba Dos",
+    "email": "lider2@example.test",
+    "role": "LEADER",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Integrante Prueba 1",
+    "email": "miembro1@example.test",
+    "role": "MEMBER",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Integrante Prueba 2",
+    "email": "miembro2@example.test",
+    "role": "MEMBER",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Integrante Prueba 3",
+    "email": "miembro3@example.test",
+    "role": "MEMBER",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Integrante Prueba 4",
+    "email": "miembro4@example.test",
+    "role": "MEMBER",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Integrante Prueba 5 (inactivo)",
+    "email": "miembro5@example.test",
+    "role": "MEMBER",
+    "active": false
+  }
+]
